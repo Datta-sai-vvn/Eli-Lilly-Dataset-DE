@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS artifacts
+desktop.ini
+ehthumbs.db
+
+# Secrets — never commit
+.env
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Optional: if real openFDA data is later downloaded, don't commit it by default
+# Uncomment the next line if you add real FDA data and want to keep it local:
+# data/bronze_raw/openfda/
